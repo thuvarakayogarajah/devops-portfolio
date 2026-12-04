@@ -1,0 +1,6 @@
+# Image-Größe – 2026-12-04
+REPOSITORY               TAG       SIZE
+ausgabenverwaltung-web   latest    236MB
+
+Basis zum Vergleich:
+REPOSITORY   TAG       SIZE

@@ -2,7 +2,7 @@
   Hinweis zur Erstellung: Bei der Überarbeitung dieses Runbooks wurde KI
   (Claude, Anthropic) als Hilfsmittel eingesetzt – für Review, Hinweise auf
   Lücken sowie Formatierungs- und Strukturkorrekturen. Inhalte, Werte und
-  Befehle wurden von der Autorin am eigenen Setup geprüft.
+  Befehle wurden von mir am eigenen Setup geprüft.
 -->
 
 # Deployment-Runbook – Expense Tracker auf Render (Free Tier)
