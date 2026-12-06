@@ -32,3 +32,25 @@ local     ausgabenverwaltung_db-data
 ## 5) Liste nach up – Eintrag muss noch da sein
 [{"amount":"12.50","category":"food","date":"2026-12-04","id":1}]
 
+
+# Gegenprobe: docker compose down -v – 2026-12-06 12:23
+
+## 1) Daten vorhanden (nach normalem down/up)
+[{"amount":"30.00","category":"transport","date":"2026-12-06","id":1}]
+
+
+## 2) docker compose down -v (löscht das Volume)
+ Volume ausgabenverwaltung_db-data Removing 
+ Volume ausgabenverwaltung_db-data Removed 
+
+Volume nach down -v (Liste muss leer sein):
+DRIVER    VOLUME NAME
+
+## 3) docker compose up -d
+ Container ausgabenverwaltung-web-1 Started 
+
+## 4) Liste nach up – leer, weil das Volume gelöscht wurde
+[]
+
+
+Ergebnis: Die Daten liegen im benannten Volume db-data und nicht im Container.
