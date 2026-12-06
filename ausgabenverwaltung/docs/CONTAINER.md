@@ -57,7 +57,7 @@ startet dabei einmal intern neu. In diesen Sekunden kann `web` kurz als
 `healthy`. `depends_on: condition: service_healthy` sorgt dafür, dass `web`
 erst startet, wenn `db` Verbindungen annimmt.
 
-## Image-Größe
+## Image-Grösse
 
 Das Image `ausgabenverwaltung-web` ist **236 MB** gross
 (Protokoll: [`evidence/image-size.txt`](evidence/image-size.txt)).
